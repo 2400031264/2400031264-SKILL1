@@ -1,0 +1,9 @@
+Git Version Control Lab Notes
+
+1. Git is used to track changes in files.
+2. It helps multiple developers work together.
+3. Common commands:
+   - git init
+   - git add
+   - git commit
+   - git push
